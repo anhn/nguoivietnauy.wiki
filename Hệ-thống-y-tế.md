@@ -1,16 +1,15 @@
 Hệ thống y tế ở Na Uy là một trong những hệ thống được đánh giá cao nhất trên thế giới, cung cấp dịch vụ chăm sóc sức khỏe chất lượng cao cho cả công dân và cư dân. Hệ thống này gồm cả y tế công và tư, với sự hỗ trợ mạnh mẽ từ chính sách bảo hiểm y tế quốc gia.
 
-Hệ Thống Y Tế Công
+# Hệ Thống Y Tế Công
 Hệ thống y tế công ở Na Uy chủ yếu được tài trợ thông qua thuế của công dân. Dịch vụ chăm sóc sức khỏe cơ bản được cung cấp miễn phí hoặc với chi phí rất thấp cho tất cả công dân. Bệnh viện và cơ sở y tế công lập phân bố đều khắp cả nước, từ các thành phố lớn đến các khu vực nông thôn, đảm bảo quyền tiếp cận dịch vụ y tế cho mọi người dân. Chất lượng dịch vụ y tế công lập ở Na Uy được đánh giá rất cao, với đội ngũ y bác sĩ có trình độ chuyên môn cao và cơ sở vật chất hiện đại.
 
-Hệ Thống Y Tế Tư
+# Hệ Thống Y Tế Tư
 Bên cạnh hệ thống y tế công, Na Uy cũng có một số cơ sở y tế tư. Các cơ sở này thường cung cấp dịch vụ chăm sóc sức khỏe chuyên biệt hoặc cao cấp, như phẫu thuật thẩm mỹ hoặc điều trị chuyên sâu. Mặc dù chi phí ở các cơ sở y tế tư thường cao hơn so với y tế công, nhưng chúng cung cấp một lựa chọn bổ sung cho những ai muốn có thêm sự linh hoạt và sự lựa chọn trong việc chăm sóc sức khỏe của mình.
 
-Chính Sách Bảo Hiểm Y Tế
+# Chính Sách Bảo Hiểm Y Tế
 Tất cả công dân và cư dân lâu năm tại Na Uy đều được bảo hiểm y tế quốc gia. Chính sách bảo hiểm này đảm bảo rằng mọi người có thể tiếp cận dịch vụ y tế cần thiết mà không gặp phải gánh nặng tài chính nặng nề. Bảo hiểm y tế quốc gia bao gồm chi phí điều trị, khám chữa bệnh và một số loại thuốc. Đối với những dịch vụ không được bảo hiểm, người dân có thể chọn bảo hiểm y tế tư như một lựa chọn bổ sung để bảo vệ tài chính của họ trong trường hợp cần các dịch vụ y tế đặc biệt hoặc điều trị tại cơ sở y tế tư.
 
 Hệ thống y tế ở Na Uy được thiết kế để đáp ứng nhu cầu sức khỏe của mọi lứa tuổi và tình trạng sức khỏe, từ việc chăm sóc thai sản đến việc điều trị các bệnh nan y và cung cấp dịch vụ phẫu thuật thẩm mỹ.
-
 1. Sinh Con và Chăm Sóc Thai Sản
 Chăm Sóc Trước Khi Sinh: Phụ nữ mang thai tại Na Uy được theo dõi sức khỏe định kỳ tại các phòng khám thai sản.
 Quá Trình Sinh Nở: Bệnh viện cung cấp dịch vụ sinh nở với sự hỗ trợ của đội ngũ y bác sĩ chuyên nghiệp.
