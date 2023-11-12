@@ -2,7 +2,7 @@ ChatGPT
 Dưới đây là một danh mục chi tiết về các nội dung cơ bản mà bạn có thể bao quát trong trang wiki để hỗ trợ cộng đồng người Việt Nam tại Na Uy:
 1. [Giới thiệu và thông tin chung](https://github.com/anhn/nguoivietnauy/wiki/Gi%E1%BB%9Bi-thi%E1%BB%87u-v%C3%A0-th%C3%B4ng-tin-chung). Mục này cung cấp thông tin tổng quan về Na Uy (lịch sử, văn hóa, xã hội), thông tin về địa lý, khí hậu, và các thành phố lớn.
 2. [Quy Trình Định Cư và Giấy Tờ.](https://github.com/anhn/nguoivietnauy/wiki/Quy-Tr%C3%ACnh-%C4%90%E1%BB%8Bnh-C%C6%B0-v%C3%A0-Gi%E1%BA%A5y-T%E1%BB%9D) Mục này cung cấp thông tin như visa và thủ tục nhập cư, giấy tờ cần thiết cho việc định cư.
-3. Công Việc và Kinh Doanh. Mục này nói về thị trường lao động tại Na Uy và cách tìm kiếm việc làm. Mục này cũng bao gồm thông tin về doanh nghiệp và khởi nghiệp.
+3. [Công Việc và Kinh Doanh](https://github.com/anhn/nguoivietnauy/wiki/H%E1%BB%87-th%E1%BB%91ng-gi%C3%A1o-d%E1%BB%A5c). Mục này nói về thị trường lao động tại Na Uy và cách tìm kiếm việc làm. Mục này cũng bao gồm thông tin về doanh nghiệp và khởi nghiệp.
 4. Hệ Thống Giáo Dục: Mục này chia sẻ về hệ thống giáo dục ở Na Uy, các trường đại học và cao đẳng, học bổng và hỗ trợ tài chính.
 5. Gia Đình và Xã Hội: Mục này nói về gia đình và hôn nhân. Chăm sóc sức khỏe và dịch vụ xã hội và hoạt động và sự kiện cộng đồng.
 6. Nhà Ở và Thị Trường Bất Động Sản. Mục này cung cấp thông tin và kinh nghiệm về việc thuê nhà và mua nhà. Cũng chia sẻ các khu vực sống phổ biến.
